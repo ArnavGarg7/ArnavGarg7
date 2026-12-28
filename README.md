@@ -1,105 +1,66 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=150&section=header&text=Hi!%20I'm%20Arnav%20Garg&fontSize=60&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Student&descAlignY=70&descSize=22&fontColor=8be9fd&font=Fira%20Code" alt="Header" />
-</div>
+# Hi, I'm Arnav Garg 👋
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=bd93f9&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI%2FML+Engineer;Student;Python,+Java,+C%2B%2B;Always+learning+new+things..." alt="Typing SVG" />
-</div>
+**I build AI applications you can check, from document Q&A that cites its sources to agents that show their work.**
 
+Third-year B.Tech CSE (AI/ML) student at UPES, Dehradun. I like taking a project all the way: the model, the API, the interface and the server it runs on.
+
+🎯 **Looking for:** AI/ML and full-stack internships, remote now or anywhere for summer 2027.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=flat-square)](https://arnavgarg07.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-1f6feb?style=flat-square)](https://arnavgarg07.vercel.app/Curriculum%20Vitae.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f6feb?style=flat-square)](https://www.linkedin.com/in/arnavgarg7115/)
+[![Email](https://img.shields.io/badge/Email-1f6feb?style=flat-square)](mailto:arnavgargdps@gmail.com)
+
+## 🚀 Things I've built
+
+| | The problem | My approach | Try it |
+|:--|:--|:--|:-:|
+| 📄 **Proxima**<br><sub>FastAPI · pgvector · Celery · React</sub> | AI answers about your documents can sound right and still be wrong. | Combines keyword and vector search, then checks every citation against the evidence it retrieved. | [Live](https://proxima-arnav.duckdns.org)<br>[Code](https://github.com/ArnavGarg7/Proxima) |
+| 🕸️ **DIRIS**<br><sub>FastAPI · Neo4j · ChromaDB · React</sub> | Plain vector search misses how people, places and ideas connect. | Turns documents into a knowledge graph you can explore and question. | [Live](https://diris-arnav.duckdns.org)<br>[Code](https://github.com/ArnavGarg7/Diris) |
+| 🏎️ **Apex**<br><sub>FastAPI · FastF1 · D3.js · Three.js</sub> | Formula 1 data is rich but hard to read. | Plots telemetry on circuit maps and compares any two drivers lap by lap. | [Live](https://apex-92c8d.web.app)<br>[Code](https://github.com/ArnavGarg7/Apex) |
+| 🗓️ **My OS**<br><sub>Next.js · TypeScript · PostgreSQL · Docker</sub> | Tasks, habits, health and money live in separate apps. | Puts them in one daily planner, where AI suggests and you decide. | [Live](https://myosarnav.duckdns.org)<br>[Code](https://github.com/ArnavGarg7/My-OS) |
+| 📬 **Inroad**<br><sub>Python · Gemini · Groq · Tavily</sub> | Finding relevant internships takes hours every week. | An agent that finds matching roles each morning and drafts a resume for each. | [Code](https://github.com/ArnavGarg7/Inroad) |
+
+<details open>
+<summary><b>See inside DIRIS</b> (knowledge graph view)</summary>
 <br>
+<img src="https://raw.githubusercontent.com/ArnavGarg7/Diris/main/docs/images/knowledge_graph.png" alt="DIRIS knowledge graph showing linked people, places and concepts" width="100%">
+</details>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" align="right" style="margin-left: 20px; border-radius: 10px;" />
-  
-  <h2 align="left">👨‍💻 About Me</h2>
-  <ul align="left">
-    <li>🎓 <strong>B.Tech CSE</strong> student at UPES.</li>
-    <li>💼 <strong>Experience:</strong> AIML Intern @ <strong>TagTaste Foods</strong> | AI Intern @ <strong>Mirai School of Tech</strong> | Full Stack Dev @ <strong>Unified Mentor</strong>.</li>
-    <li>🌱 Currently focusing on <strong>AI/ML</strong>, <strong>DSA and Full Stack Development </strong>.</li>
-    <li>💬 Ask me about <strong>Python, React, FastAPI, Machine Learning</strong>.</li>
-    <li>📄 Check out my <a href="https://drive.google.com/file/d/1hbaiaV0upi0Z0Dd2EGSkeFrpFRnCqGqk/view?usp=sharing"><strong>Resume</strong></a>.</li>
-    <li>⚡ Fun fact: I am a <strong>national-level Lawn Tennis player</strong> and love reading <strong>novels</strong>!</li>
-  </ul>
-</div>
+**Team project:** [VoiceShield](https://github.com/ArnavGarg7/VoiceShield) detects voice-cloning scam calls, built for Smart India Hackathon 2026. I worked on the multilingual scam-intent classifier and the evidence certificates.
 
-<br clear="both">
+## 🌍 Open source
 
----
+- **[kornia](https://github.com/kornia/kornia/pull/3677)** (merged): fixed a colour conversion bug in the PyTorch computer vision library, and the test that had been hiding it.
+- **[Continue](https://github.com/continuedev/continue/pull/12886)** (in review): image attachments failing on Windows.
+- **[DeepChem](https://github.com/deepchem/deepchem/pull/4910)** (in review): a safeguard against accidentally deleting a dataset folder.
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+## 💼 Experience
 
-<div align="center">
-  <h4>Languages</h4>
-  <p>
-    <img src="https://img.shields.io/badge/C-282A36?style=for-the-badge&logo=c&logoColor=8BE9FD" alt="C" />
-    <img src="https://img.shields.io/badge/C%2B%2B-282A36?style=for-the-badge&logo=c%2B%2B&logoColor=8BE9FD" alt="C++" />
-    <img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=java&logoColor=FFB86C" alt="Java" />
-    <img src="https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=FF79C6" alt="Python" />
-    <img src="https://img.shields.io/badge/JavaScript-282A36?style=for-the-badge&logo=javascript&logoColor=F1FA8C" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/TypeScript-282A36?style=for-the-badge&logo=typescript&logoColor=8BE9FD" alt="TypeScript" />
-  </p>
+- **AI/ML Intern**, TagTaste Foods (2026)
+- **AI Intern**, Mirai School of Technology (2025)
+- **Full-Stack Developer**, Unified Mentor
 
-  <h4>Frontend</h4>
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-282A36?style=for-the-badge&logo=html5&logoColor=FF5555" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-282A36?style=for-the-badge&logo=css3&logoColor=8BE9FD" alt="CSS3" />
-    <img src="https://img.shields.io/badge/React-282A36?style=for-the-badge&logo=react&logoColor=8BE9FD" alt="React" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-282A36?style=for-the-badge&logo=tailwind-css&logoColor=8BE9FD" alt="Tailwind" />
-    <img src="https://img.shields.io/badge/Figma-282A36?style=for-the-badge&logo=figma&logoColor=FF79C6" alt="Figma" />
-  </p>
+## 🛠️ Toolbox
 
-  <h4>Backend & Databases</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-282A36?style=for-the-badge&logo=node.js&logoColor=50FA7B" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express.js-282A36?style=for-the-badge&logo=express&logoColor=F8F8F2" alt="Express.js" />
-    <img src="https://img.shields.io/badge/MongoDB-282A36?style=for-the-badge&logo=mongodb&logoColor=50FA7B" alt="MongoDB" />
-    <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD" alt="MySQL" />
-  </p>
+- **Languages:** Python, TypeScript, JavaScript, Java, C++
+- **AI and ML:** PyTorch, scikit-learn, XGBoost, RAG, knowledge graphs
+- **Web:** FastAPI, React, Next.js, Node.js, Tailwind CSS
+- **Data and infrastructure:** PostgreSQL, pgvector, Neo4j, MongoDB, MySQL, Redis, Docker
 
-  <h4>Tools & Platforms</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Git-282A36?style=for-the-badge&logo=git&logoColor=FF5555" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub-282A36?style=for-the-badge&logo=github&logoColor=F8F8F2" alt="GitHub" />
-    <img src="https://img.shields.io/badge/Postman-282A36?style=for-the-badge&logo=postman&logoColor=FFB86C" alt="Postman" />
-    <img src="https://img.shields.io/badge/VS_Code-282A36?style=for-the-badge&logo=visual-studio-code&logoColor=8BE9FD" alt="VS Code" />
-  </p>
-</div>
+## 🤝 Let's connect
+
+Hiring for an AI or full-stack internship, or want to talk about one of these projects? Email is the quickest way to reach me.
+
+📧 [arnavgargdps@gmail.com](mailto:arnavgargdps@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/arnavgarg7115/) · 🌐 [Portfolio](https://arnavgarg07.vercel.app)
 
 ---
 
-<h2 align="center">💡 Quote of the Day</h2>
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Quote" />
-</div>
-
-<h2 align="center">📊 Stats & Activity</h2>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-stats.svg" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-streak.svg" width="48%" alt="GitHub Streak" />
-</div>
-<br>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/top-langs.svg" width="60%" alt="Top Languages" />
-</div>
-
----
-
-<h2 align="center">🐍 Contribution Snake</h2>
-<div align="center">
-  <!-- Note: You need to set up the GitHub Action for the snake graph (see instructions below) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ArnavGarg7/ArnavGarg7/output/github-contribution-grid-snake.svg">
   </picture>
-</div>
-
----
-
-<h2 align="center">🤝 Let's Connect</h2>
-<div align="center">
-  <a href="https://linkedin.com/in/arnavgarg-upes"><img src="https://img.shields.io/badge/LinkedIn-282A36?style=for-the-badge&logo=linkedin&logoColor=8BE9FD" alt="LinkedIn"/></a>
-  <a href="mailto:arnavgargdps@gmail.com"><img src="https://img.shields.io/badge/Email-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6" alt="Email"/></a>
-  <a href="https://www.hackerrank.com/profile/arnavgargdps"><img src="https://img.shields.io/badge/HackerRank-282A36?style=for-the-badge&logo=hackerrank&logoColor=50FA7B" alt="HackerRank"/></a>
-  <a href="https://github.com/ArnavGarg7"><img src="https://img.shields.io/badge/GitHub-282A36?style=for-the-badge&logo=github&logoColor=F8F8F2" alt="GitHub"/></a>
+  <br>
+  <sub>Off the keyboard: painting, novels and a past life as a national-level tennis player 🎾</sub>
 </div>
