@@ -54,10 +54,10 @@
       <p><a href="https://github.com/ArnavGarg7/Inroad"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ VoiceShield</h3>
-      <p>Team project for SIH 2026 that detects voice-cloning scam calls. I worked on scam-intent detection and evidence certificates.</p>
-      <p><code>PyTorch · FastAPI · Next.js</code></p>
-      <p><a href="https://github.com/ArnavGarg7/VoiceShield"><b>Code</b></a></p>
+      <h3>🔬 Medimg</h3>
+      <p>Ranks skin lesion images by risk in your browser, and refuses the ones it can't judge.</p>
+      <p><code>PyTorch · ONNX Runtime · SvelteKit</code></p>
+      <p><a href="https://medimg.duckdns.org"><b>Live demo</b></a> · <a href="https://github.com/ArnavGarg7/medimg"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
